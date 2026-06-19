@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+data/jobs_clean.csv
+.DS_Store

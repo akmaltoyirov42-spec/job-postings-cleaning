@@ -1,0 +1,271 @@
+job_id,title,company,city,job_type,salary,skills,experience
+22,QA Engineer,Webify Inc,Samarkand,intern,,"Docker, Python",5 years
+219,backend developer,Webify,tashkent,part time,100000,git;pandas;Java;scikit-learn;AWS,1+ years
+246,QA Engineer,Nimbus,tashkent,intern,  ,Python;scikit-learn,3+ yrs
+102,data analyst ,DataLab,tashkent,part time,$100k-120k,"Excel,Kubernetes,scikit-learn",entry level
+138,data analyst ,Webify Inc,remote ,Part-time,"$40,000",SQL;git,1+ years
+240,data analyst , cloudify,Tashkent,Full-time,negotiable,"Java, Kubernetes, React, scikit-learn",1+ years
+176,Data Analyst, cloudify,Samarkand,FULL-TIME,  ,"Docker,pandas,git,AWS,React",3+ yrs
+123,Junior ML Engineer,Webify Inc,Remote,full time,100k,Java;pandas;Kubernetes,1+ years
+263,Backend Developer,Webify,Tashkent,full time,$100k-120k,"scikit-learn , git , Excel",entry level
+137,ML engineer,Webify,remote ,Full-time,100000,"Linux,Excel,Java,pandas",no experience
+105, qa engineer,Cloudify,SAMARKAND,intern,,"Excel , scikit-learn , React",2 years
+31,Backend Developer,DATALAB,remote ,Contract,negotiable,"pandas, scikit-learn, Java",3+ yrs
+3,QA Engineer,TechCorp,Remote,intern,70000-90000,"Python, pandas, SQL, scikit-learn",entry level
+50,Backend Developer,Webify,Tashkent,full time,$100k-120k,"scikit-learn , git , Excel",entry level
+121,Data Analyst,DATALAB,tashkent,FULL-TIME,  ,"Linux,SQL,AWS,git,pandas",1+ years
+140, qa engineer,Cloudify,Remote,intern,70000,SQL;Python;scikit-learn,3+ yrs
+7,data analyst ,DataLab,SAMARKAND,Internship,  ,"Linux,scikit-learn",no experience
+93,backend developer,Webify,Samarkand,intern,,SQL;Linux;pandas;Kubernetes;Java,2 years
+165,DevOps Engineer,Cloudify,Remote,Full-time,  ,"scikit-learn, pandas",1+ years
+243,Data Analyst,DATALAB,Tashkent,contract ,  ,SQL;pandas;scikit-learn;React,no experience
+266,QA Engineer,Webify Inc,remote ,part time,,"pandas,React",3+ yrs
+169,data analyst ,Nimbus,SAMARKAND,intern,  ,"pandas,React,scikit-learn",3+ yrs
+94,Frontend Developer,DATALAB,tashkent,part time,100000,"pandas,Excel",1+ years
+247,backend developer,Webify Inc,Remote,FULL-TIME,  ,Excel;Java;scikit-learn;Kubernetes,entry level
+109,backend developer,Webify Inc,SAMARKAND,Contract,"$70,000","React,git,Docker,Linux,pandas",5 years
+88, qa engineer,nimbus,Remote,FULL-TIME,  ,React;SQL,entry level
+129,Frontend Developer,Nimbus,remote ,Full-time,100000-120000,Java;scikit-learn;SQL,1+ years
+179,backend developer, cloudify,SAMARKAND,Contract,$60k-80k,"SQL , AWS",1+ years
+17,Frontend Developer,DATALAB,SAMARKAND,intern,$100k-120k,Python;Java,
+233,Frontend Developer,nimbus,SAMARKAND,Full-time,  ,"Excel,Docker,SQL",1+ years
+103,ML engineer,DATALAB,Remote,Internship,$60k-80k,"pandas , Excel , React",entry level
+215,ML engineer,nimbus,Tashkent,Internship,,AWS;pandas;SQL,1+ years
+113,Data Analyst,Webify,Remote,Internship,"$40,000","Python,Docker",5 years
+135,QA Engineer,Webify Inc,SAMARKAND,part time,,"Java,Excel,pandas,scikit-learn,SQL",no experience
+80,Backend Developer,nimbus,Tashkent,Part-time,"$80,000","Linux,Kubernetes",5 years
+104,Backend Developer,Cloudify,Remote,contract ,60000,"React , Linux , Python",2 years
+225,QA Engineer,DataLab,Samarkand,Full-time,"$100,000","Excel,git,Docker,AWS",3+ yrs
+16,Junior ML Engineer,techcorp ,Tashkent,part time,50k,"Java,git,Docker,pandas",2 years
+193,DevOps Engineer,Cloudify,tashkent,Internship,  ,"SQL,Linux,scikit-learn",2 years
+54,Junior ML Engineer,DATALAB,Samarkand,full time,50000-70000,"SQL, Kubernetes, Docker, scikit-learn, Python",
+111,DevOps Engineer,Cloudify,Samarkand,Internship,negotiable,"Docker , Java",no experience
+100,QA Engineer,Cloudify,Tashkent,Internship,negotiable,"Linux,Excel,React",1+ years
+221,backend developer,DATALAB,Samarkand,intern,$80k-100k,"Kubernetes,Python,Excel",entry level
+82,Backend Developer,Webify,remote ,part time,80000,"Excel , React",3+ yrs
+153,data analyst ,TechCorp,Tashkent,Part-time,60000-80000,pandas;Python;Linux;AWS,1+ years
+84,ML engineer,DataLab,Samarkand,FULL-TIME,60000-80000,Python;Excel,
+87,data analyst , cloudify,Tashkent,full time,negotiable,"Kubernetes, git, AWS, SQL, Java",
+262,Backend Developer,nimbus,Remote,contract ,$50k-70k,"Linux,Docker,pandas,Python,Excel",2 years
+44,ML engineer,DataLab,remote ,FULL-TIME,$70k-90k,"Excel , scikit-learn",no experience
+268,Backend Developer,techcorp ,tashkent,Part-time,,git;Docker;Excel;AWS;pandas,
+98,backend developer,Cloudify,tashkent,Full-time,"$50,000","AWS,Linux",entry level
+52,QA Engineer,DATALAB,Samarkand,full time,  ,"pandas , Python , AWS",5 years
+12,backend developer,DataLab,tashkent,Internship,40k,"Excel, Linux, git",2 years
+71,backend developer,DATALAB,SAMARKAND,contract ,70k,"Docker , AWS",2 years
+203,QA Engineer,TechCorp,Remote,Internship,60000,AWS;Excel,5 years
+267,Frontend Developer,Webify Inc,Tashkent,part time,40k,Python;Java;Docker;pandas,1+ years
+61,backend developer,TechCorp,SAMARKAND,Part-time,  ,Kubernetes;React;Linux,2 years
+239, qa engineer,Webify,Remote,Part-time,,scikit-learn;Java;Excel;SQL;React,2 years
+78,Frontend Developer,DATALAB,SAMARKAND,part time,"$50,000",SQL;pandas;AWS,entry level
+24,data analyst ,TechCorp,remote ,FULL-TIME,negotiable,"git , Excel , scikit-learn",2 years
+159, qa engineer,nimbus,tashkent,full time,60000,"git,Kubernetes",5 years
+74,Junior ML Engineer,TechCorp,SAMARKAND,full time,  ,"scikit-learn , Java",no experience
+68, qa engineer, cloudify,SAMARKAND,Contract,"$50,000","AWS, pandas",3+ yrs
+264,Junior ML Engineer,nimbus,Remote,Full-time,,pandas;Linux;Excel,2 years
+227,Frontend Developer,DATALAB,Samarkand,Internship,$90k-110k,"git, Java",no experience
+199,Backend Developer,DATALAB,remote ,FULL-TIME,,"Excel,Docker,Kubernetes,SQL",
+235, qa engineer,TechCorp,Tashkent,contract ,$100k-120k,"React,Docker,SQL,git,Linux",3+ yrs
+210,Data Analyst,Cloudify,SAMARKAND,part time,"$50,000","Linux , React , SQL",
+29,Backend Developer,DataLab,SAMARKAND,contract ,80k,"Docker, Kubernetes",3+ yrs
+18,data analyst ,Webify,Samarkand,FULL-TIME,100000,"Kubernetes,scikit-learn,React,Python",entry level
+234,Data Analyst, cloudify,remote ,contract ,$50k-70k,"React,Docker,AWS,SQL",5 years
+173,Backend Developer,DATALAB,Samarkand,Part-time,40000-60000,"pandas,AWS,Java,scikit-learn",2 years
+90,Backend Developer,nimbus,Samarkand,contract ,,"React , Docker , Kubernetes , scikit-learn , AWS",5 years
+39,Junior ML Engineer,nimbus,Remote,Full-time,,pandas;Linux;Excel,2 years
+230,Frontend Developer,Nimbus,Tashkent,contract ,  ,SQL;Excel;AWS;scikit-learn,3+ yrs
+166,QA Engineer,nimbus,Samarkand,Full-time,"$70,000","Java,AWS,Python,React",2 years
+158,Junior ML Engineer, cloudify,Samarkand,full time,negotiable,"scikit-learn,Java,Kubernetes,git,React",2 years
+89,Frontend Developer,Webify Inc,remote ,part time,$80k-100k,Docker;Excel;Python;AWS;Kubernetes,3+ yrs
+200,Frontend Developer,Webify Inc,Samarkand,intern,$100k-120k,"Python, Docker, Excel, React",5 years
+145,Frontend Developer,DataLab,Tashkent,Internship,,"pandas , git , Python , SQL , AWS",1+ years
+30,backend developer,TechCorp,Tashkent,intern,$80k-100k,"scikit-learn,git,Excel,Docker,Python",1+ years
+64,DevOps Engineer,DATALAB,Tashkent,Full-time,,"git,Excel,Linux",2 years
+229,Frontend Developer,Webify,Samarkand,contract ,  ,"Java,pandas,Linux,scikit-learn,git",
+190,data analyst ,Webify Inc,Remote,Part-time,$60k-80k,SQL;Kubernetes;Python,no experience
+119,Data Analyst,Cloudify,tashkent,Internship,,"React,Python",3+ yrs
+19,Junior ML Engineer,Cloudify,SAMARKAND,part time,  ,"Linux, scikit-learn",no experience
+58,data analyst ,Webify Inc,Remote,FULL-TIME,"$100,000",AWS;Java;SQL;Kubernetes,2 years
+232,QA Engineer, cloudify,tashkent,Full-time,,"Kubernetes, scikit-learn, pandas",2 years
+205,backend developer,Webify Inc,Remote,Internship,  ,"pandas,Docker",5 years
+242,backend developer, cloudify,Samarkand,Contract,70000,"Java,Excel,React",
+79,DevOps Engineer,Nimbus,Remote,Part-time,80k,"scikit-learn, Excel",
+212,ML engineer,DataLab,tashkent,full time,  ,"pandas,git",2 years
+195,DevOps Engineer,Nimbus,tashkent,Internship,40000,Kubernetes;React,no experience
+77,QA Engineer, cloudify,remote ,part time,80000,AWS;Docker;scikit-learn;React;Linux,no experience
+49,QA Engineer,DATALAB,Tashkent,Contract,negotiable,"Docker , pandas",1+ years
+168,Backend Developer,DATALAB,Remote,Part-time,negotiable,"AWS , React , pandas , Java , scikit-learn",
+43,Frontend Developer,DATALAB,remote ,Internship,$60k-80k,"Docker,Python,React,git,AWS",5 years
+28,Junior ML Engineer,Nimbus,tashkent,Part-time,80k,pandas;Java;git;Excel;Linux,no experience
+194,Frontend Developer,techcorp ,Samarkand,Internship,$90k-110k,"SQL,Linux,Excel",3+ yrs
+206,Frontend Developer, cloudify,Samarkand,intern,70k,"Excel, git, SQL, Linux",1+ years
+250, qa engineer,Webify Inc,Remote,Contract,50000-70000,SQL;Java;Linux;AWS;Kubernetes,entry level
+170,DevOps Engineer,techcorp ,remote ,Contract,$60k-80k,"AWS , Java , git , Excel",2 years
+117,DevOps Engineer,Cloudify,Samarkand,intern,,"Excel, Python, Java, Docker",2 years
+127,ML engineer,Cloudify,Samarkand,Internship,negotiable,"pandas,Java,Python,Docker,git",entry level
+201,Data Analyst,Webify Inc,Samarkand,Part-time,negotiable,Java;Linux;Excel,1+ years
+155,DevOps Engineer, cloudify,Tashkent,FULL-TIME,40000-60000,scikit-learn;Kubernetes;React;SQL,entry level
+26,Frontend Developer,DataLab,Tashkent,intern,50000-70000,"scikit-learn,Java,git,SQL",5 years
+46,backend developer,Webify Inc,Remote,contract ,  ,"AWS , SQL",5 years
+37,backend developer,DATALAB,tashkent,intern,negotiable,Python;React;git,2 years
+181,Frontend Developer,Cloudify,Remote,Full-time,  ,"Docker , Excel , pandas , AWS",3+ yrs
+209, qa engineer, cloudify,tashkent,full time,100000,Linux;React,5 years
+187,data analyst ,Nimbus,tashkent,part time,70000-90000,"Kubernetes,Java",1+ years
+269,backend developer,DataLab,Samarkand,contract ,negotiable,"Linux , Java , React , git , Excel",1+ years
+167,Junior ML Engineer,techcorp ,SAMARKAND,Internship,  ,"scikit-learn,Linux,React,Python,SQL",1+ years
+96,Frontend Developer,Webify,Remote,Full-time,  ,"Python, Kubernetes, Linux, pandas",entry level
+139,data analyst ,nimbus,remote ,Full-time,$70k-90k,"pandas, SQL, Docker, Kubernetes",5 years
+116,ML engineer,Cloudify,Samarkand,intern,40k,"Java, React, Kubernetes",5 years
+217,Junior ML Engineer,DataLab,remote ,intern,negotiable,"Python , React , scikit-learn , Excel , SQL",no experience
+270,backend developer,DataLab,tashkent,Internship,40k,"Excel, Linux, git",2 years
+191, qa engineer,TechCorp,Tashkent,contract ,,"React , Kubernetes , SQL",entry level
+6,backend developer,DataLab,Samarkand,contract ,negotiable,"Linux , Java , React , git , Excel",1+ years
+189,data analyst ,Cloudify,SAMARKAND,contract ,  ,AWS;pandas;SQL,1+ years
+91,QA Engineer,TechCorp,SAMARKAND,full time,60000-80000,git;Excel,3+ yrs
+11,Frontend Developer,Webify Inc,Tashkent,part time,40k,Python;Java;Docker;pandas,1+ years
+35,ML engineer, cloudify,Remote,Contract,"$40,000","scikit-learn , git",5 years
+251,ML engineer,DataLab,remote ,FULL-TIME,$70k-90k,"Excel , scikit-learn",no experience
+208,DevOps Engineer,Webify Inc,SAMARKAND,FULL-TIME,negotiable,"Java, Python",3+ yrs
+36,Frontend Developer,DataLab,Tashkent,full time,negotiable,Java;Docker;Excel;Linux,1+ years
+81,Frontend Developer,Webify,SAMARKAND,contract ,"$60,000","Docker,Python,AWS,Java,Linux",5 years
+133,backend developer,techcorp ,Samarkand,intern,60000-80000,React;Python;Linux;git,5 years
+152,Junior ML Engineer, cloudify,Samarkand,Internship,60000-80000,Excel;scikit-learn;git,5 years
+56,backend developer,Webify,Tashkent,Internship,,"pandas , Python , SQL , AWS , git",no experience
+245,Junior ML Engineer,DATALAB,Tashkent,Part-time,,"git, Docker, React",2 years
+258,backend developer,DataLab,Remote,contract ,  ,"pandas,Linux,scikit-learn,AWS",
+132,ML engineer,Nimbus,Remote,Contract,,React;Python,entry level
+157,Frontend Developer,DATALAB,remote ,FULL-TIME,60000,git;AWS;Java;React;pandas,no experience
+120, qa engineer,Webify,Tashkent,FULL-TIME,100k,"SQL,git,Java,Kubernetes",3+ yrs
+259,ML engineer,DataLab,remote ,FULL-TIME,$70k-90k,"Excel , scikit-learn",no experience
+257,Junior ML Engineer,DATALAB,Samarkand,full time,50000-70000,"SQL, Kubernetes, Docker, scikit-learn, Python",
+261,backend developer,nimbus,remote ,full time,50000,Kubernetes;Python;Java,no experience
+175, qa engineer,nimbus,tashkent,FULL-TIME,  ,"Python, AWS, Java, React",5 years
+147,QA Engineer,nimbus,Remote,full time,40k,Kubernetes;React;SQL;pandas,5 years
+13,backend developer,DataLab,Remote,contract ,  ,"pandas,Linux,scikit-learn,AWS",
+131,Data Analyst,Nimbus,tashkent,Full-time,"$90,000","Kubernetes,AWS,Excel,React",5 years
+184,DevOps Engineer, cloudify,Remote,Internship,,"pandas,Python,Linux,SQL",1+ years
+218, qa engineer,DataLab,Remote,Part-time,90k,SQL;Kubernetes,2 years
+34,Backend Developer,Cloudify,SAMARKAND,Full-time,100000-120000,"pandas, Linux",5 years
+185,Frontend Developer,Webify Inc,SAMARKAND,Full-time,40000,"AWS , pandas , SQL",entry level
+97, qa engineer,nimbus,remote ,Contract,  ,"scikit-learn, AWS",3+ yrs
+134,Backend Developer,Webify,tashkent,full time,40000,"Python, pandas",1+ years
+73,data analyst ,Nimbus,remote ,FULL-TIME,100000-120000,"Kubernetes , Python",no experience
+144,Backend Developer,Webify Inc,remote ,Contract,$80k-100k,"SQL, pandas, Java",5 years
+197,data analyst ,Webify Inc,tashkent,contract ,"$60,000",SQL;AWS;Docker,2 years
+213,Backend Developer, cloudify,Tashkent,part time,,"AWS , Linux , Python , React",2 years
+142,DevOps Engineer,Nimbus,remote ,Full-time,"$100,000","scikit-learn, React, Linux",
+182,data analyst ,Nimbus,Remote,Contract,100k,Linux;SQL;AWS,entry level
+192,DevOps Engineer,DataLab,Samarkand,contract ,  ,"Python, pandas, scikit-learn, Linux, Excel",3+ yrs
+122,backend developer,techcorp ,remote ,full time,negotiable,SQL;Docker;React;Excel,3+ yrs
+95,backend developer,nimbus,remote ,Part-time,80000-100000,"AWS,SQL,scikit-learn,Kubernetes,Python",entry level
+204,QA Engineer, cloudify,Samarkand,Contract,60000-80000,"SQL , pandas , Excel , git",no experience
+25,QA Engineer,Webify Inc,remote ,part time,,"pandas,React",3+ yrs
+5,ML engineer,techcorp ,tashkent,Part-time,90000-110000,Linux;git,2 years
+249,Data Analyst,TechCorp,Remote,Contract,"$90,000","Excel,Docker,Java,scikit-learn,AWS",no experience
+254,backend developer,DataLab,Samarkand,contract ,negotiable,"Linux , Java , React , git , Excel",1+ years
+148,Junior ML Engineer,Nimbus,Tashkent,part time,"$70,000",Python;pandas;git;Kubernetes,1+ years
+126,DevOps Engineer, cloudify,Tashkent,Internship,100000-120000,"Linux, Kubernetes, scikit-learn, Excel",
+99,DevOps Engineer,Nimbus,tashkent,Full-time,40k,Kubernetes;Excel;SQL;Linux;React,entry level
+86,Frontend Developer,Webify Inc,tashkent,contract ,,"SQL,Excel,Docker,Linux",1+ years
+186,ML engineer, cloudify,Remote,Full-time,  ,"scikit-learn, git, Java",no experience
+177,backend developer,DataLab,tashkent,Internship,,"Java, Excel",entry level
+57,Junior ML Engineer,Cloudify,Remote,Contract,  ,"Java , AWS , Python , SQL",no experience
+69,Data Analyst,DataLab,Remote,Part-time,$80k-100k,"Python , pandas",no experience
+4,Junior ML Engineer,Nimbus,SAMARKAND,Contract,  ,pandas;Excel;Python,
+47,Backend Developer,Webify Inc,Tashkent,Part-time,negotiable,"Kubernetes,AWS",5 years
+14,Data Analyst,Webify,SAMARKAND,FULL-TIME,$90k-110k,"scikit-learn , React , Docker , Java",5 years
+265,ML engineer,Nimbus,Samarkand,part time,  ,"SQL , Docker , Java , pandas",no experience
+124,Backend Developer,Nimbus,Remote,Part-time,,Excel;pandas;Docker;SQL;git,3+ yrs
+55,ML engineer,DATALAB,Samarkand,full time,50000,"scikit-learn , Linux , Python , Java , AWS",
+66,QA Engineer,TechCorp,Tashkent,Contract,"$40,000",Excel;git;AWS;Java,5 years
+161,ML engineer,Webify,remote ,Part-time,,"Docker, Linux",5 years
+188,Frontend Developer,TechCorp,remote ,intern,,"Excel , pandas",1+ years
+231,Data Analyst,TechCorp,Samarkand,Contract,"$80,000","Python , scikit-learn , git , Linux",5 years
+106, qa engineer,TechCorp,SAMARKAND,Full-time,$80k-100k,pandas;git;Java;Excel;Kubernetes,entry level
+1,Junior ML Engineer,Webify,SAMARKAND,contract ,90k,"Docker, git, Linux, pandas, Kubernetes",1+ years
+228,Data Analyst,DATALAB,Tashkent,intern,80k,SQL;git;scikit-learn;Kubernetes;Linux,no experience
+118,Backend Developer,Webify Inc,SAMARKAND,Internship,100000-120000,"Excel, Linux, React, Java",no experience
+222,Data Analyst,TechCorp,SAMARKAND,Full-time,$60k-80k,SQL;Linux,entry level
+198,QA Engineer,techcorp ,Remote,full time,,Java;Docker;Excel;pandas;Python,2 years
+20,DevOps Engineer, cloudify,Samarkand,part time,60000,"scikit-learn,React",3+ yrs
+128,Junior ML Engineer,Cloudify,tashkent,FULL-TIME,100000,"pandas,AWS,React",no experience
+211,Backend Developer,techcorp ,tashkent,Full-time,"$40,000","Excel,Docker,scikit-learn",
+23,Frontend Developer,TechCorp,tashkent,part time,,git;Docker;Java;scikit-learn;React,2 years
+53,backend developer,Cloudify,tashkent,Full-time,"$70,000","pandas,Python,scikit-learn",
+141,QA Engineer,nimbus,remote ,Internship,80000,"Excel , React , AWS , git",5 years
+216, qa engineer,Webify Inc,SAMARKAND,full time,60000-80000,Docker;scikit-learn;Linux;Python;Java,no experience
+178,ML engineer,Nimbus,remote ,full time,$90k-110k,"scikit-learn , Kubernetes , Linux , SQL",1+ years
+143,backend developer,Cloudify,tashkent,contract ,60000-80000,"Linux,Java",5 years
+41,backend developer,nimbus,tashkent,Full-time,$70k-90k,"Kubernetes , SQL , Docker",no experience
+172,Backend Developer,DataLab,Tashkent,full time,70k,"Excel,SQL,git",no experience
+115,QA Engineer,Webify,Samarkand,Full-time,  ,"scikit-learn , Docker , pandas , Python , Linux",2 years
+112,DevOps Engineer,DATALAB,Samarkand,Full-time,negotiable,"AWS, Excel, Linux, React",2 years
+220,Backend Developer,Nimbus,Remote,FULL-TIME,40000-60000,"Kubernetes, git, Linux, scikit-learn, pandas",entry level
+151,Frontend Developer,Cloudify,remote ,intern,,Python;git;pandas,
+9,Junior ML Engineer,techcorp ,tashkent,contract ,"$60,000","Excel,Linux",entry level
+59,Data Analyst, cloudify,SAMARKAND,contract ,80000-100000,Docker;Linux;React;Kubernetes;Python,5 years
+156, qa engineer,Cloudify,Tashkent,Part-time,$60k-80k,"Kubernetes,SQL,pandas",3+ yrs
+65,Frontend Developer,Webify,SAMARKAND,part time,"$100,000",Python;pandas;Kubernetes;SQL;Excel,1+ years
+160,ML engineer,DATALAB,remote ,full time,80000-100000,"Docker,git",2 years
+92,Frontend Developer, cloudify,remote ,Part-time,80k,"pandas, Kubernetes",2 years
+255,DevOps Engineer, cloudify,Samarkand,full time,"$50,000","React,Kubernetes,scikit-learn,AWS",1+ years
+21,data analyst , cloudify,SAMARKAND,contract ,40000-60000,"Excel, git",5 years
+174,Junior ML Engineer,nimbus,Tashkent,Internship,50000,"scikit-learn , Java , pandas , React , SQL",1+ years
+10,Junior ML Engineer,nimbus,Tashkent,Contract,,"Docker, pandas, Linux",entry level
+40,ML engineer,Nimbus,Samarkand,part time,  ,"SQL , Docker , Java , pandas",no experience
+253,backend developer,nimbus,remote ,full time,50000,Kubernetes;Python;Java,no experience
+62,Backend Developer,nimbus,tashkent,Contract,"$70,000","React, Excel, pandas, AWS",1+ years
+252,Frontend Developer,Webify Inc,Tashkent,part time,40k,Python;Java;Docker;pandas,1+ years
+107,ML engineer,DataLab,Samarkand,intern,$80k-100k,git;SQL;Linux;scikit-learn,3+ yrs
+63,ML engineer,Cloudify,Remote,intern,"$70,000","Python,Excel,scikit-learn,AWS,Linux",
+125,QA Engineer,techcorp ,Samarkand,part time,80000-100000,"Docker,Kubernetes,SQL,scikit-learn",1+ years
+32,ML engineer,Webify,remote ,intern,50000,Python;Excel;scikit-learn;SQL;Linux,
+183,Data Analyst,Webify Inc,SAMARKAND,FULL-TIME,negotiable,git;Excel;Java;SQL,entry level
+38,QA Engineer,TechCorp,Remote,Full-time,50000-70000,"Java, Docker, git, React",3+ yrs
+33,ML engineer,DataLab,Tashkent,Internship,  ,"Excel,Kubernetes,React,pandas,AWS",3+ yrs
+244,QA Engineer,nimbus,Tashkent,intern,  ,pandas;git;AWS;Excel;Docker,2 years
+226,QA Engineer,Cloudify,Remote,FULL-TIME,40000,Excel;Python;Docker,2 years
+196,QA Engineer,Nimbus,Tashkent,intern,,"git , React , SQL",1+ years
+85,DevOps Engineer,nimbus,tashkent,FULL-TIME,,"git,Python,pandas,scikit-learn",no experience
+171,Backend Developer,Nimbus,SAMARKAND,part time,  ,"pandas,Linux",2 years
+146,Frontend Developer,DATALAB,Remote,Contract,100000-120000,"Python, pandas, Kubernetes",2 years
+8,DevOps Engineer, cloudify,Samarkand,full time,"$50,000","React,Kubernetes,scikit-learn,AWS",1+ years
+108,Backend Developer,Webify,Tashkent,part time,40k,"AWS, git, pandas",3+ yrs
+154,data analyst ,DataLab,tashkent,Contract,"$100,000","Kubernetes, React, SQL",2 years
+256,Data Analyst,Webify,SAMARKAND,FULL-TIME,$90k-110k,"scikit-learn , React , Docker , Java",5 years
+162,backend developer,Webify,Remote,part time,80000,"Kubernetes, pandas, scikit-learn, git",
+236,Frontend Developer,techcorp ,Tashkent,intern,  ,pandas;Java;AWS,no experience
+164,Junior ML Engineer,Webify Inc,remote ,part time,negotiable,"Java, Linux, scikit-learn",2 years
+163,data analyst ,nimbus,Samarkand,Contract,  ,"Kubernetes , SQL , Python , Linux , Docker",5 years
+223,Data Analyst,Webify,Tashkent,FULL-TIME,negotiable,"Docker, Kubernetes, Excel, SQL",5 years
+136,DevOps Engineer,techcorp ,Samarkand,Part-time,negotiable,"Docker, SQL, Python",entry level
+202,data analyst ,Webify Inc,Remote,contract ,$60k-80k,"React , Kubernetes , Java , Linux",2 years
+60,Backend Developer,nimbus,Remote,contract ,$50k-70k,"Linux,Docker,pandas,Python,Excel",2 years
+70, qa engineer,DATALAB,tashkent,Contract,"$80,000",SQL;pandas;AWS,3+ yrs
+114,Frontend Developer,techcorp ,Samarkand,contract ,50000,"git, Python",
+76,backend developer,Nimbus,Remote,Contract,70000-90000,"Linux,Kubernetes,Python,SQL",2 years
+110,DevOps Engineer,Webify Inc,Samarkand,full time,"$70,000",React;pandas,
+45,QA Engineer,DATALAB,remote ,Part-time,  ,"Python,React",entry level
+237,QA Engineer,nimbus,Remote,Part-time,"$70,000","git, AWS, React, Excel",no experience
+238,data analyst ,DataLab,tashkent,Contract,80k,"Excel,React,pandas",entry level
+130,backend developer,DataLab,Remote,Internship,  ,"SQL, React, Python",entry level
+27,Frontend Developer,DATALAB,SAMARKAND,Contract,60000,"SQL , Python , React , Linux",
+260,Backend Developer,DATALAB,remote ,Contract,negotiable,"pandas, scikit-learn, Java",3+ yrs
+51,Data Analyst, cloudify,tashkent,Contract,  ,"Kubernetes,Linux,scikit-learn,Docker,git",1+ years
+207, qa engineer,nimbus,Samarkand,full time,negotiable,"SQL, React, git",3+ yrs
+83,backend developer,Nimbus,remote ,intern,40k,"Docker , pandas , SQL",5 years
+248,backend developer,Webify Inc,Remote,part time,40000,"React , Java , scikit-learn , AWS , pandas",1+ years
+2,backend developer,nimbus,remote ,full time,50000,Kubernetes;Python;Java,no experience
+150,DevOps Engineer,DATALAB,Remote,intern,,"Python, Kubernetes, SQL, Linux",1+ years
+214,Frontend Developer,TechCorp,SAMARKAND,intern,100000-120000,"AWS, Python, git",entry level
+75,Frontend Developer,Webify Inc,remote ,part time,50k,"AWS,SQL,pandas",entry level
+149,Junior ML Engineer,Nimbus,Tashkent,part time,$40k-60k,Docker;SQL;git;pandas;Kubernetes,no experience
+42,Backend Developer,techcorp ,tashkent,Part-time,,git;Docker;Excel;AWS;pandas,
+67, qa engineer,techcorp ,Remote,Contract,,"git , Excel , React , AWS",2 years
+241,DevOps Engineer,TechCorp,Tashkent,intern,80000,"Python , Excel",no experience
+101,Junior ML Engineer,Webify Inc,SAMARKAND,contract ,"$80,000",Linux;Python,3+ yrs
+224, qa engineer, cloudify,tashkent,Internship,90k,Python;React;Linux;Kubernetes;Excel,no experience
+48,Junior ML Engineer,DataLab,Remote,full time,90k,Linux;Docker;pandas,
+180,data analyst ,Webify Inc,Remote,Part-time,$50k-70k,"Linux,scikit-learn",2 years
+15,Frontend Developer,DataLab,tashkent,FULL-TIME,,pandas;Python,
+72,Backend Developer,Webify,tashkent,full time,  ,Kubernetes;pandas;Excel;git;Python,entry level
